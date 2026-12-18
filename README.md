@@ -1,18 +1,82 @@
-# MoodFlix
-Mood-based movie and TV recommendations, including Korean dramas. University iOS final project — Aida Ramazanova.
 
-## Run
-1. Open `MoodFlix.xcodeproj` in Xcode (the original project uses the newer `.xcproj` project format).
-2. Copy your own TMDB v3 API key into `MoodFlix/Secrets.xcconfig` (replace YOUR_API_KEY). If the file is missing, create it with `TMDB_API_KEY = YOUR_API_KEY`. Config.xcconfig includes it optionally. Never commit the secret.
-3. Resolve Swift packages, choose an iPhone simulator, then Run. Internet is required for live data.
+# MoodFlix 🎬
+
+MoodFlix is an iOS application that recommends movies,
+TV series and Korean dramas based on the user's mood.
+
+## Developer
+
+Aida Ramazanova
 
 ## Features
-Home: trending movies and Korean dramas, categories, debounced search. Mood: six choices and random recommendation. Recommendations: genre mapping and movie/series filters. Details: poster, synopsis, genres, rating, watchlist toggle. Watchlist and personal ratings persist in UserDefaults. Rating sheet returns data via RatingDelegate. Trailer uses WKWebView and TMDB videos; YouTube may restrict embedding, so an in-web-view link is offered. No full movies are streamed.
+
+- Browse trending movies and TV series
+- Search movies and Korean dramas
+- Filter content by category
+- Choose from six different moods
+- Get mood-based recommendations
+- View movie and series details
+- Watch trailers inside the app
+- Add and remove titles from the watchlist
+- Rate movies and TV series
+- Save personal ratings and favorites
 
 ## Technologies
-Swift / UIKit, Storyboard Auto Layout and stack views, collection view prototype cells, navigation and tab controllers, modal sheets, URLSession dataTask and completion closures, Codable, custom delegate, UserDefaults. Kingfisher (SPM) loads and caches posters and cancels downloads when cells are reused.
 
-API: [TMDB documentation](https://developer.themoviedb.org/docs/getting-started). This product uses the TMDB API but is not endorsed or certified by TMDB. Add official TMDB attribution/logo in the final app as required by TMDB.
+- Swift
+- UIKit
+- Storyboard
+- Auto Layout
+- UIStackView
+- UICollectionView and Custom Cells
+- UINavigationController
+- UITabBarController
+- URLSession and Codable
+- Custom Delegate Protocol
+- UserDefaults
+- WebKit
+- Swift Package Manager
 
-## Before submission
-This version has been syntax-checked and storyboard XML references checked, but not compiled or run on macOS. Build and test on small and large iPhones, inspect Auto Layout warnings, verify trailer availability and all flows. Capture actual screenshots of Home, Mood, Recommendations, Details, Watchlist, Rating, Trailer, loading and error states; add them here. Submit the GitHub link, not the ZIP. Keep existing commit history.
+## API
+
+The application uses The Movie Database (TMDB) API.
+
+Documentation: https://developer.themoviedb.org/
+
+## Swift Package
+
+[Kingfisher](https://github.com/onevcat/Kingfisher)
+
+Used to download and cache movie posters.
+
+## Screenshots
+
+| Home | Mood Selection | Recommendations |
+|:---:|:---:|:---:|
+| <img src="Screenshots/home.png" width="230"> | <img src="Screenshots/mood.png" width="230"> | <img src="Screenshots/recommendations.png" width="230"> |
+
+| Details | Watchlist | App Icon |
+|:---:|:---:|:---:|
+| <img src="Screenshots/details.png" width="230"> | <img src="Screenshots/watchlist.png" width="230"> | <img src="Screenshots/appicon.png" width="230"> |
+
+## How to Run
+
+1. Clone the repository.
+2. Open MoodFlix.xcodeproj in Xcode.
+3. Create MoodFlix/Secrets.xcconfig.
+4. Add your TMDB API key:
+
+   TMDB_API_KEY = YOUR_API_KEY
+
+5. Select an iPhone Simulator.
+6. Build and run the application.
+
+## Attribution
+
+This product uses the TMDB API but is not endorsed
+or certified by TMDB.
+
+## About
+
+iOS Development — Final Project, 2026.
+
