@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25509" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="kt0-Mc-t2y">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25509" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="59f1ef0b69a2">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25507"/>
@@ -8,7 +8,7 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
+        <!--MoodFlix-->
         <scene sceneID="tne-QT-ifu">
             <objects>
                 <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="MoodFlix" customModuleProvider="target" sceneMemberID="viewController">
@@ -16,8 +16,8 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="dmW-GQ-LNy">
-                                <rect key="frame" x="24" y="75" width="345" height="100.66666666666669"/>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="dmW-GQ-LNy">
+                                <rect key="frame" x="24" y="129" width="345" height="82"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="MoodFlix." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ooq-6r-Id4">
                                         <rect key="frame" x="0.0" y="0.0" width="345" height="32.333333333333336"/>
@@ -26,13 +26,13 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="What are you in the mood for?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="40u-6V-u64">
-                                        <rect key="frame" x="0.0" y="44.333333333333329" width="345" height="28.666666666666671"/>
-                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                        <rect key="frame" x="0.0" y="37.333333333333343" width="345" height="24"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                         <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Find the perfect movie for your feelings." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fJc-H9-yer">
-                                        <rect key="frame" x="0.0" y="85" width="345" height="15.666666666666671"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Find the perfect movie for your feelings. • Data: TMDB" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fJc-H9-yer">
+                                        <rect key="frame" x="0.0" y="66.333333333333343" width="345" height="15.666666666666671"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="13"/>
                                         <color key="textColor" red="0.71764705882352942" green="0.65098039215686276" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         <nil key="highlightedColor"/>
@@ -40,7 +40,7 @@
                                 </subviews>
                             </stackView>
                             <searchBar contentMode="redraw" searchBarStyle="minimal" placeholder="Search movies &amp; series..." translatesAutoresizingMaskIntoConstraints="NO" id="0iH-EL-Has">
-                                <rect key="frame" x="24" y="196" width="345" height="48"/>
+                                <rect key="frame" x="24" y="231" width="345" height="48"/>
                                 <constraints>
                                     <constraint firstAttribute="height" constant="48" id="3SH-xq-wTN"/>
                                 </constraints>
@@ -50,7 +50,7 @@
                                 </connections>
                             </searchBar>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="14B-8I-4Dg">
-                                <rect key="frame" x="24" y="263.66666666666669" width="345" height="143"/>
+                                <rect key="frame" x="24" y="299" width="345" height="143"/>
                                 <subviews>
                                     <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="ML0-DD-uqN">
                                         <rect key="frame" x="18" y="15.999999999999996" width="158" height="60.666666666666657"/>
@@ -92,6 +92,9 @@
                                                 <integer key="value" value="10"/>
                                             </userDefinedRuntimeAttribute>
                                         </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="chooseMood:" destination="BYZ-38-t0r" eventType="touchUpInside" id="7f63f95caf5e"/>
+                                        </connections>
                                     </button>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="🎭" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="o8b-zz-SA7">
                                         <rect key="frame" x="269" y="20" width="60" height="60"/>
@@ -121,17 +124,32 @@
                                     <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
                                 </userDefinedRuntimeAttributes>
                             </view>
+                            <segmentedControl contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="2febbdcfc06b">
+                                <rect key="frame" x="24" y="494" width="345" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="f919fed22d6b"/>
+                                </constraints>
+                                <segments>
+                                    <segment title="All"/>
+                                    <segment title="Movies"/>
+                                    <segment title="K-Dramas"/>
+                                    <segment title="Series"/>
+                                </segments>
+                                <connections>
+                                    <action selector="categoryChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="cad71140905c"/>
+                                </connections>
+                            </segmentedControl>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Trending now" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Cdx-lI-1CR">
-                                <rect key="frame" x="24.000000000000007" y="426.66666666666669" width="127.66666666666669" height="24"/>
+                                <rect key="frame" x="24.000000000000007" y="462" width="127.66666666666669" height="24"/>
                                 <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
                                 <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="W9n-Nh-FM0">
-                                <rect key="frame" x="24" y="462.66666666666674" width="345" height="347.33333333333326"/>
+                                <rect key="frame" x="24" y="536" width="345" height="225"/>
                                 <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
-                                <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Uxn-de-AAH">
-                                    <size key="itemSize" width="128" height="128"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Uxn-de-AAH">
+                                    <size key="itemSize" width="164" height="270"/>
                                     <size key="headerReferenceSize" width="0.0" height="0.0"/>
                                     <size key="footerReferenceSize" width="0.0" height="0.0"/>
                                     <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
@@ -185,12 +203,17 @@
                                     </collectionViewCell>
                                 </cells>
                             </collectionView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="98bdd933549c">
+                                <rect key="frame" x="178" y="630" width="37" height="37"/>
+                            </activityIndicatorView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
                             <constraint firstItem="Cdx-lI-1CR" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="2R3-Pg-hxf"/>
-                            <constraint firstItem="W9n-Nh-FM0" firstAttribute="top" secondItem="Cdx-lI-1CR" secondAttribute="bottom" constant="12" id="2l4-XU-siI"/>
+                            <constraint firstItem="98bdd933549c" firstAttribute="centerY" secondItem="W9n-Nh-FM0" secondAttribute="centerY" id="2da5aff9978a"/>
+                            <constraint firstItem="W9n-Nh-FM0" firstAttribute="top" secondItem="2febbdcfc06b" secondAttribute="bottom" constant="8" id="2l4-XU-siI"/>
+                            <constraint firstItem="2febbdcfc06b" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="902125bf5005"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="dmW-GQ-LNy" secondAttribute="trailing" constant="24" id="Ezx-Me-Mn7"/>
                             <constraint firstItem="0iH-EL-Has" firstAttribute="top" secondItem="dmW-GQ-LNy" secondAttribute="bottom" constant="20" id="G8i-bU-Zhh"/>
                             <constraint firstItem="dmW-GQ-LNy" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="Mzv-Rk-mR8"/>
@@ -198,35 +221,39 @@
                             <constraint firstAttribute="trailing" secondItem="0iH-EL-Has" secondAttribute="trailing" constant="24" id="Qhg-bD-Xdm"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="W9n-Nh-FM0" secondAttribute="trailing" constant="24" id="Qpi-gf-lHK"/>
                             <constraint firstItem="0iH-EL-Has" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="UNt-zw-GHL"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="dmW-GQ-LNy" secondAttribute="trailing" constant="24" id="bYb-wa-ozG"/>
-                            <constraint firstItem="dmW-GQ-LNy" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="cFc-8P-wy8"/>
+                            <constraint firstItem="98bdd933549c" firstAttribute="centerX" secondItem="W9n-Nh-FM0" secondAttribute="centerX" id="bd8c32b93930"/>
+                            <constraint firstItem="2febbdcfc06b" firstAttribute="top" secondItem="Cdx-lI-1CR" secondAttribute="bottom" constant="8" id="c9af0d18ca84"/>
                             <constraint firstItem="W9n-Nh-FM0" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="d9W-Sv-HwD"/>
                             <constraint firstItem="14B-8I-4Dg" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="eRn-qD-goW"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="2febbdcfc06b" secondAttribute="trailing" constant="24" id="f08ce1032eb5"/>
                             <constraint firstItem="dmW-GQ-LNy" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="jls-WS-9Kz"/>
-                            <constraint firstItem="dmW-GQ-LNy" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="24" id="mUR-8b-gxW"/>
                             <constraint firstItem="Cdx-lI-1CR" firstAttribute="top" secondItem="14B-8I-4Dg" secondAttribute="bottom" constant="20" id="xWz-Vk-WpV"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="W9n-Nh-FM0" secondAttribute="bottom" constant="8" id="y4Q-Ac-AGT"/>
                             <constraint firstAttribute="trailing" secondItem="14B-8I-4Dg" secondAttribute="trailing" constant="24" id="zG8-05-CjW"/>
                         </constraints>
                     </view>
-                    <navigationItem key="navigationItem" id="La8-Kn-2Nq"/>
+                    <navigationItem key="navigationItem" title="MoodFlix" id="La8-Kn-2Nq"/>
                     <connections>
+                        <outlet property="category" destination="2febbdcfc06b" id="421d34d4de47"/>
                         <outlet property="collectionView" destination="W9n-Nh-FM0" id="NXw-S6-7Gg"/>
                         <outlet property="logoLabel" destination="Ooq-6r-Id4" id="PMe-Bh-jNZ"/>
                         <outlet property="moodCard" destination="14B-8I-4Dg" id="0ba-2A-cZi"/>
                         <outlet property="searchBar" destination="0iH-EL-Has" id="Rpe-YF-o8W"/>
+                        <outlet property="spinner" destination="98bdd933549c" id="1b9a09118791"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="1020.6106870229007" y="76.760563380281695"/>
         </scene>
-        <!--Navigation Controller-->
+        <!--Home-->
         <scene sceneID="SeL-hc-Rzk">
             <objects>
-                <navigationController automaticallyAdjustsScrollViewInsets="NO" navigationBarHidden="YES" id="kt0-Mc-t2y" sceneMemberID="viewController">
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="kt0-Mc-t2y" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Home" image="house" catalog="system" id="6ccc43752256"/>
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="ONP-c7-7hP">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
@@ -238,5 +265,752 @@
             </objects>
             <point key="canvasLocation" x="93.89312977099236" y="76.760563380281695"/>
         </scene>
+        <!--Your mood-->
+        <scene sceneID="6c852a9b34d2">
+            <objects>
+                <viewController storyboardIdentifier="MoodViewController" id="7172ee494336" customClass="MoodViewController" customModule="MoodFlix" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="795f5008db18">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="ec1d8a69ab42">
+                                <rect key="frame" x="24" y="70.999999999999972" width="345" height="440.33333333333326"/>
+                                <subviews>
+                                    <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="How are you feeling today?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="28d218cee9cc">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="32.333333333333336"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="27"/>
+                                        <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Choose a mood and find your next favorite." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="34715be7cc07">
+                                        <rect key="frame" x="0.0" y="42.333333333333329" width="345" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" red="0.71764705882352942" green="0.65098039215686276" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="26bd4123d53c">
+                                        <rect key="frame" x="0.0" y="69.333333333333343" width="345" height="72"/>
+                                        <subviews>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5065e77fe430">
+                                                <rect key="frame" x="0.0" y="0.0" width="167.66666666666666" height="72"/>
+                                                <color key="backgroundColor" red="0.53725490196078429" green="0.3843137254901961" blue="0.16862745098039217" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="72" id="fc7ea6b821eb"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="😊 Happy"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="pick:" destination="7172ee494336" eventType="touchUpInside" id="b0faf2f2da5c"/>
+                                                </connections>
+                                            </button>
+                                            <button tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="982d71dd062d">
+                                                <rect key="frame" x="177.66666666666663" y="0.0" width="167.33333333333337" height="72"/>
+                                                <color key="backgroundColor" red="0.19215686274509805" green="0.36862745098039218" blue="0.5725490196078431" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="🥺 Sad"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="pick:" destination="7172ee494336" eventType="touchUpInside" id="32ac14869dc2"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="01b84b066f3e">
+                                        <rect key="frame" x="0.0" y="151.33333333333334" width="345" height="72"/>
+                                        <subviews>
+                                            <button tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9e48fe997acd">
+                                                <rect key="frame" x="0.0" y="0.0" width="167.66666666666666" height="72"/>
+                                                <color key="backgroundColor" red="0.52156862745098043" green="0.18823529411764706" blue="0.30196078431372547" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="72" id="aa8daf45ed93"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="💗 Romantic"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="pick:" destination="7172ee494336" eventType="touchUpInside" id="ca740e8cfe8a"/>
+                                                </connections>
+                                            </button>
+                                            <button tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aa084efb16e3">
+                                                <rect key="frame" x="177.66666666666663" y="0.0" width="167.33333333333337" height="72"/>
+                                                <color key="backgroundColor" red="0.22352941176470589" green="0.46666666666666667" blue="0.35686274509803922" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="😌 Relaxed"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="pick:" destination="7172ee494336" eventType="touchUpInside" id="4f1a5c937bf8"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="f7face200da8">
+                                        <rect key="frame" x="0.0" y="233.33333333333331" width="345" height="72"/>
+                                        <subviews>
+                                            <button tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="365fc91da7b1">
+                                                <rect key="frame" x="0.0" y="0.0" width="167.66666666666666" height="72"/>
+                                                <color key="backgroundColor" red="0.41176470588235292" green="0.25490196078431371" blue="0.54509803921568623" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="72" id="75259031026f"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="🤩 Excited"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="pick:" destination="7172ee494336" eventType="touchUpInside" id="6c57264af1ec"/>
+                                                </connections>
+                                            </button>
+                                            <button tag="5" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="53fb734c1267">
+                                                <rect key="frame" x="177.66666666666663" y="0.0" width="167.33333333333337" height="72"/>
+                                                <color key="backgroundColor" red="0.5725490196078431" green="0.38823529411764707" blue="0.25882352941176473" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="🥹 Nostalgic"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="pick:" destination="7172ee494336" eventType="touchUpInside" id="a907613faa77"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Choose a mood" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="aa341c4c540f">
+                                        <rect key="frame" x="0.0" y="315.33333333333331" width="345" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" red="0.9137254901960784" green="0.62745098039215685" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7a7935a60f1f">
+                                        <rect key="frame" x="0.0" y="342.33333333333331" width="345" height="44"/>
+                                        <color key="backgroundColor" red="0.61960784313725492" green="0.16078431372549021" blue="0.29411764705882354" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="d58910f1ae92"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Find my match →"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="match:" destination="7172ee494336" eventType="touchUpInside" id="4a2c1f96edc0"/>
+                                        </connections>
+                                    </button>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="a00924c9f0c9">
+                                        <rect key="frame" x="0.0" y="396.33333333333331" width="345" height="44"/>
+                                        <color key="backgroundColor" red="0.12941176470588237" green="0.10588235294117647" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="74eef1f1b234"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Surprise me"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="surprise:" destination="7172ee494336" eventType="touchUpInside" id="9fdf8f443981"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="a438946257df"/>
+                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="ec1d8a69ab42" firstAttribute="leading" secondItem="a438946257df" secondAttribute="leading" constant="24" id="861c51660251"/>
+                            <constraint firstItem="ec1d8a69ab42" firstAttribute="top" secondItem="a438946257df" secondAttribute="top" constant="12" id="8bb8dc55c017"/>
+                            <constraint firstItem="a438946257df" firstAttribute="trailing" secondItem="ec1d8a69ab42" secondAttribute="trailing" constant="24" id="b58287e693c9"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Your mood" id="be3897dc84a9"/>
+                    <connections>
+                        <outlet property="status" destination="aa341c4c540f" id="e6798e2cd433"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7bf702645f82" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1866" y="77"/>
+        </scene>
+        <!--Your matches-->
+        <scene sceneID="2dd68ab59302">
+            <objects>
+                <viewController storyboardIdentifier="RecommendationsViewController" id="a149d085876a" customClass="RecommendationsViewController" customModule="MoodFlix" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="40947e4a0a42">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="f22e0b30cf79">
+                                <rect key="frame" x="24" y="71" width="345" height="735"/>
+                                <subviews>
+                                    <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Made for your mood." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="456cb4ea1dd0">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="27.666666666666668"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="23"/>
+                                        <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <segmentedControl contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="eb70e883fa81">
+                                        <rect key="frame" x="0.0" y="37.666666666666671" width="345" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="34" id="945d815e0043"/>
+                                        </constraints>
+                                        <segments>
+                                            <segment title="All"/>
+                                            <segment title="Movies"/>
+                                            <segment title="Series"/>
+                                        </segments>
+                                        <connections>
+                                            <action selector="filterChanged:" destination="a149d085876a" eventType="valueChanged" id="474c726e7a60"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="0548a6c2f0af">
+                                        <rect key="frame" x="0.0" y="81.666666666666686" width="345" height="653.33333333333326"/>
+                                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="baf7d798a033">
+                                            <size key="itemSize" width="164" height="270"/>
+                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                        </collectionViewFlowLayout>
+                                        <cells>
+                                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="fdb147b8ca87" customClass="MovieCell" customModule="MoodFlix">
+                                                <rect key="frame" x="0.0" y="0.0" width="164" height="270"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="2277800d122e">
+                                                    <rect key="frame" x="0.0" y="0.0" width="164" height="270"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="a5b525762a16">
+                                                            <rect key="frame" x="0.0" y="0.0" width="164" height="220"/>
+                                                            <color key="backgroundColor" red="0.12941176470588234" green="0.10588235294117647" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="220" id="755a94163e6b"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Movie title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9fa2e7b9e634">
+                                                            <rect key="frame" x="0.0" y="228" width="164" height="15.666666666666657"/>
+                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="13"/>
+                                                            <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2026" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="97d5dfe7004e">
+                                                            <rect key="frame" x="0.0" y="247.66666666666666" width="164" height="13.333333333333343"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                                            <color key="textColor" red="0.71764705882352942" green="0.65098039215686276" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                    <constraints>
+                                                        <constraint firstAttribute="trailing" secondItem="97d5dfe7004e" secondAttribute="trailing" id="016b84e34fa8"/>
+                                                        <constraint firstItem="9fa2e7b9e634" firstAttribute="leading" secondItem="2277800d122e" secondAttribute="leading" id="2f70f2a8bcb0"/>
+                                                        <constraint firstItem="9fa2e7b9e634" firstAttribute="top" secondItem="a5b525762a16" secondAttribute="bottom" constant="8" id="5314eb82abe9"/>
+                                                        <constraint firstItem="a5b525762a16" firstAttribute="leading" secondItem="2277800d122e" secondAttribute="leading" id="5c54cbc22a50"/>
+                                                        <constraint firstItem="97d5dfe7004e" firstAttribute="leading" secondItem="2277800d122e" secondAttribute="leading" id="67ef16e5ef31"/>
+                                                        <constraint firstItem="a5b525762a16" firstAttribute="top" secondItem="2277800d122e" secondAttribute="top" id="72fba19ead6d"/>
+                                                        <constraint firstAttribute="trailing" secondItem="a5b525762a16" secondAttribute="trailing" id="7b6552a59f36"/>
+                                                        <constraint firstAttribute="trailing" secondItem="9fa2e7b9e634" secondAttribute="trailing" id="bf27be16bf02"/>
+                                                        <constraint firstItem="97d5dfe7004e" firstAttribute="top" secondItem="9fa2e7b9e634" secondAttribute="bottom" constant="4" id="ca7ace2759e8"/>
+                                                    </constraints>
+                                                </collectionViewCellContentView>
+                                                <size key="customSize" width="164" height="270"/>
+                                                <connections>
+                                                    <outlet property="posterImageView" destination="a5b525762a16" id="604b773b1d34"/>
+                                                    <outlet property="titleLabel" destination="9fa2e7b9e634" id="76c9f1d56c8e"/>
+                                                    <outlet property="yearLabel" destination="97d5dfe7004e" id="88531e64dde8"/>
+                                                </connections>
+                                            </collectionViewCell>
+                                        </cells>
+                                    </collectionView>
+                                </subviews>
+                            </stackView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="d28bfaf6742d">
+                                <rect key="frame" x="178" y="461" width="37" height="37"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="31cee8d777e6"/>
+                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="d28bfaf6742d" firstAttribute="centerY" secondItem="0548a6c2f0af" secondAttribute="centerY" id="227ba403e59c"/>
+                            <constraint firstItem="f22e0b30cf79" firstAttribute="leading" secondItem="31cee8d777e6" secondAttribute="leading" constant="24" id="24653d8b0d87"/>
+                            <constraint firstItem="d28bfaf6742d" firstAttribute="centerX" secondItem="0548a6c2f0af" secondAttribute="centerX" id="39fe21cc7236"/>
+                            <constraint firstItem="31cee8d777e6" firstAttribute="bottom" secondItem="f22e0b30cf79" secondAttribute="bottom" constant="12" id="4527ab0ea44e"/>
+                            <constraint firstItem="31cee8d777e6" firstAttribute="trailing" secondItem="f22e0b30cf79" secondAttribute="trailing" constant="24" id="4657a2cc606f"/>
+                            <constraint firstItem="f22e0b30cf79" firstAttribute="top" secondItem="31cee8d777e6" secondAttribute="top" constant="12" id="6b69c37caa14"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Your matches" id="7ce6e3b478ff"/>
+                    <connections>
+                        <outlet property="collectionView" destination="0548a6c2f0af" id="0a035e7a3fb5"/>
+                        <outlet property="filter" destination="eb70e883fa81" id="189bc2909ccc"/>
+                        <outlet property="heading" destination="456cb4ea1dd0" id="adab60ea30f2"/>
+                        <outlet property="spinner" destination="d28bfaf6742d" id="5e395c156351"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="648a98ec95a8" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="94" y="832"/>
+        </scene>
+        <!--My Watchlist-->
+        <scene sceneID="6768bb0e2886">
+            <objects>
+                <viewController storyboardIdentifier="WatchlistViewController" id="26126aa00a7c" customClass="WatchlistViewController" customModule="MoodFlix" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5b258a506f82">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="8d2133d2863b">
+                                <rect key="frame" x="24" y="125" width="345" height="632"/>
+                                <subviews>
+                                    <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your personal collection" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="7eafe4249725">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="27.666666666666668"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="23"/>
+                                        <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <segmentedControl contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="dd7ca727e312">
+                                        <rect key="frame" x="0.0" y="37.666666666666657" width="345" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="34" id="c1fe79ed0603"/>
+                                        </constraints>
+                                        <segments>
+                                            <segment title="All"/>
+                                            <segment title="Movies"/>
+                                            <segment title="Series"/>
+                                        </segments>
+                                        <connections>
+                                            <action selector="filterChanged:" destination="26126aa00a7c" eventType="valueChanged" id="015c6b964b89"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="89d86cc46323">
+                                        <rect key="frame" x="0.0" y="81.666666666666686" width="345" height="550.33333333333326"/>
+                                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="daed86de6c52">
+                                            <size key="itemSize" width="164" height="270"/>
+                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                        </collectionViewFlowLayout>
+                                        <cells>
+                                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="a89bbe753685" customClass="MovieCell" customModule="MoodFlix">
+                                                <rect key="frame" x="0.0" y="0.0" width="164" height="270"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="99af26f785c6">
+                                                    <rect key="frame" x="0.0" y="0.0" width="164" height="270"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="803bc2fbec2c">
+                                                            <rect key="frame" x="0.0" y="0.0" width="164" height="220"/>
+                                                            <color key="backgroundColor" red="0.12941176470588234" green="0.10588235294117647" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="220" id="5c0380c8e845"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Movie title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="23df0379efb5">
+                                                            <rect key="frame" x="0.0" y="228" width="164" height="15.666666666666657"/>
+                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="13"/>
+                                                            <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="2026" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="008e4ccb0d3b">
+                                                            <rect key="frame" x="0.0" y="247.66666666666666" width="164" height="13.333333333333343"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                                            <color key="textColor" red="0.71764705882352942" green="0.65098039215686276" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                    <constraints>
+                                                        <constraint firstItem="803bc2fbec2c" firstAttribute="leading" secondItem="99af26f785c6" secondAttribute="leading" id="000af0f2e959"/>
+                                                        <constraint firstAttribute="trailing" secondItem="23df0379efb5" secondAttribute="trailing" id="5522a2f24f07"/>
+                                                        <constraint firstAttribute="trailing" secondItem="008e4ccb0d3b" secondAttribute="trailing" id="5d97dc065d12"/>
+                                                        <constraint firstItem="23df0379efb5" firstAttribute="top" secondItem="803bc2fbec2c" secondAttribute="bottom" constant="8" id="74eefafa91f4"/>
+                                                        <constraint firstAttribute="trailing" secondItem="803bc2fbec2c" secondAttribute="trailing" id="8d2761de88be"/>
+                                                        <constraint firstItem="008e4ccb0d3b" firstAttribute="top" secondItem="23df0379efb5" secondAttribute="bottom" constant="4" id="9d8d653c782b"/>
+                                                        <constraint firstItem="008e4ccb0d3b" firstAttribute="leading" secondItem="99af26f785c6" secondAttribute="leading" id="d72cc7f2b0e4"/>
+                                                        <constraint firstItem="803bc2fbec2c" firstAttribute="top" secondItem="99af26f785c6" secondAttribute="top" id="eea73f324167"/>
+                                                        <constraint firstItem="23df0379efb5" firstAttribute="leading" secondItem="99af26f785c6" secondAttribute="leading" id="fa17d409128d"/>
+                                                    </constraints>
+                                                </collectionViewCellContentView>
+                                                <size key="customSize" width="164" height="270"/>
+                                                <connections>
+                                                    <outlet property="posterImageView" destination="803bc2fbec2c" id="f4b262c1bc4d"/>
+                                                    <outlet property="titleLabel" destination="23df0379efb5" id="a828c3641d27"/>
+                                                    <outlet property="yearLabel" destination="008e4ccb0d3b" id="da3d633717d8"/>
+                                                </connections>
+                                            </collectionViewCell>
+                                        </cells>
+                                    </collectionView>
+                                </subviews>
+                            </stackView>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="8eae240c0f84">
+                                <rect key="frame" x="178" y="463.33333333333331" width="37" height="37"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="34ab5a66dd10"/>
+                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="8d2133d2863b" firstAttribute="leading" secondItem="34ab5a66dd10" secondAttribute="leading" constant="24" id="0d90e0a897ba"/>
+                            <constraint firstItem="8eae240c0f84" firstAttribute="centerY" secondItem="89d86cc46323" secondAttribute="centerY" id="376ab78cb41f"/>
+                            <constraint firstItem="34ab5a66dd10" firstAttribute="trailing" secondItem="8d2133d2863b" secondAttribute="trailing" constant="24" id="61799c7e254e"/>
+                            <constraint firstItem="34ab5a66dd10" firstAttribute="bottom" secondItem="8d2133d2863b" secondAttribute="bottom" constant="12" id="781b71fefe58"/>
+                            <constraint firstItem="8eae240c0f84" firstAttribute="centerX" secondItem="89d86cc46323" secondAttribute="centerX" id="bc46eb5fbf25"/>
+                            <constraint firstItem="8d2133d2863b" firstAttribute="top" secondItem="34ab5a66dd10" secondAttribute="top" constant="12" id="d31bd815732d"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="My Watchlist" id="6962ffecc0bd"/>
+                    <connections>
+                        <outlet property="collectionView" destination="89d86cc46323" id="ac661e48708b"/>
+                        <outlet property="filter" destination="dd7ca727e312" id="8e1554f6bd00"/>
+                        <outlet property="heading" destination="7eafe4249725" id="fb4b3682e41d"/>
+                        <outlet property="spinner" destination="8eae240c0f84" id="a4e2052eeba0"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="eb4839ac3b17" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1021" y="842"/>
+        </scene>
+        <!--Details-->
+        <scene sceneID="05d295fff184">
+            <objects>
+                <viewController storyboardIdentifier="DetailViewController" id="4b55fb7f1b4b" customClass="DetailViewController" customModule="MoodFlix" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="27991633420f">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="702017327a32">
+                                <rect key="frame" x="24" y="71" width="345" height="735"/>
+                                <subviews>
+                                    <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="ce55c9ea51e3">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="513.33333333333337"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="763c8f31a076">
+                                                <rect key="frame" x="0.0" y="0.0" width="345" height="210"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="210" id="974cf1117823"/>
+                                                </constraints>
+                                            </imageView>
+                                            <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="b73edacee395">
+                                                <rect key="frame" x="0.0" y="220" width="345" height="32.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="27"/>
+                                                <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rating" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="54c62b4df85c">
+                                                <rect key="frame" x="0.0" y="262.33333333333331" width="345" height="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <color key="textColor" red="0.9137254901960784" green="0.62745098039215685" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="c319e2b9871d">
+                                                <rect key="frame" x="0.0" y="289.33333333333331" width="345" height="0.0"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <color key="textColor" red="0.9137254901960784" green="0.62745098039215685" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="895049f6fde7">
+                                                <rect key="frame" x="0.0" y="299.33333333333331" width="345" height="44"/>
+                                                <color key="backgroundColor" red="0.61960784313725492" green="0.16078431372549021" blue="0.29411764705882354" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="4da86c88db35"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="▶ Watch trailer"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="trailer:" destination="4b55fb7f1b4b" eventType="touchUpInside" id="1f3bddafe828"/>
+                                                </connections>
+                                            </button>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7f248dcf7d65">
+                                                <rect key="frame" x="0.0" y="353.33333333333331" width="345" height="44"/>
+                                                <color key="backgroundColor" red="0.61960784313725492" green="0.16078431372549021" blue="0.29411764705882354" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="0d7ad48b033b"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="Add to Watchlist"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="save:" destination="4b55fb7f1b4b" eventType="touchUpInside" id="a3a78d5b14e8"/>
+                                                </connections>
+                                            </button>
+                                            <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ca283f20ce35">
+                                                <rect key="frame" x="0.0" y="407.33333333333331" width="345" height="44"/>
+                                                <color key="backgroundColor" red="0.12941176470588237" green="0.10588235294117647" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="7f5ad7997258"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="☆ Rate this title"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="rate:" destination="4b55fb7f1b4b" eventType="touchUpInside" id="379bc5662fcc"/>
+                                                </connections>
+                                            </button>
+                                            <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Synopsis" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="a97315f3220b">
+                                                <rect key="frame" x="0.0" y="461.33333333333337" width="345" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Synopsis" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="944864a78c74">
+                                                <rect key="frame" x="0.0" y="495.33333333333337" width="345" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <color key="textColor" red="0.71764705882352942" green="0.65098039215686276" blue="0.69019607843137254" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="ce55c9ea51e3" firstAttribute="leading" secondItem="b2c71bc8ad01" secondAttribute="leading" id="0232bb2fdb64"/>
+                                    <constraint firstItem="ce55c9ea51e3" firstAttribute="bottom" secondItem="b2c71bc8ad01" secondAttribute="bottom" id="3e749b5dd78c"/>
+                                    <constraint firstItem="ce55c9ea51e3" firstAttribute="trailing" secondItem="b2c71bc8ad01" secondAttribute="trailing" id="6ec7571481d7"/>
+                                    <constraint firstItem="ce55c9ea51e3" firstAttribute="top" secondItem="b2c71bc8ad01" secondAttribute="top" id="d9f9a275eb08"/>
+                                    <constraint firstItem="ce55c9ea51e3" firstAttribute="width" secondItem="385cb4023986" secondAttribute="width" id="e303dc58b9b0"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="b2c71bc8ad01"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="385cb4023986"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="245c47affe6a"/>
+                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="245c47affe6a" firstAttribute="trailing" secondItem="702017327a32" secondAttribute="trailing" constant="24" id="0c2459cac0d1"/>
+                            <constraint firstItem="245c47affe6a" firstAttribute="bottom" secondItem="702017327a32" secondAttribute="bottom" constant="12" id="482fa875ed34"/>
+                            <constraint firstItem="702017327a32" firstAttribute="leading" secondItem="245c47affe6a" secondAttribute="leading" constant="24" id="adc4dc28f419"/>
+                            <constraint firstItem="702017327a32" firstAttribute="top" secondItem="245c47affe6a" secondAttribute="top" constant="12" id="ca79fd356810"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Details" id="ed41c222d874"/>
+                    <connections>
+                        <outlet property="meta" destination="54c62b4df85c" id="1a7d84a0ba91"/>
+                        <outlet property="moodLabel" destination="c319e2b9871d" id="91008f367c82"/>
+                        <outlet property="poster" destination="763c8f31a076" id="cbd3e640e5d7"/>
+                        <outlet property="ratingButton" destination="ca283f20ce35" id="0a221382de02"/>
+                        <outlet property="saveButton" destination="7f248dcf7d65" id="8e5eab8b7f1f"/>
+                        <outlet property="synopsis" destination="944864a78c74" id="a68f99b1b5c5"/>
+                        <outlet property="titleLabel" destination="b73edacee395" id="db8fbdc124e5"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="b9a07cf35a1c" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1897" y="855"/>
+        </scene>
+        <!--Rate this title-->
+        <scene sceneID="ab960e9db044">
+            <objects>
+                <viewController storyboardIdentifier="RatingViewController" id="fc899b43b052" customClass="RatingViewController" customModule="MoodFlix" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fd5817b6c351">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="00f1ece8f5e6">
+                                <rect key="frame" x="24" y="70.999999999999986" width="345" height="180.66666666666663"/>
+                                <subviews>
+                                    <label contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Select your rating" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="a3866c142686">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="28.666666666666668"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                        <color key="textColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <segmentedControl contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="16b92d2bde7e">
+                                        <rect key="frame" x="0.0" y="38.666666666666671" width="345" height="35"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="34" id="323c6174d2d9"/>
+                                        </constraints>
+                                        <segments>
+                                            <segment title="1 ★"/>
+                                            <segment title="2 ★"/>
+                                            <segment title="3 ★"/>
+                                            <segment title="4 ★"/>
+                                            <segment title="5 ★"/>
+                                        </segments>
+                                        <connections>
+                                            <action selector="changed:" destination="fc899b43b052" eventType="valueChanged" id="d1534ada8f6d"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="33ec93015a49">
+                                        <rect key="frame" x="0.0" y="82.666666666666657" width="345" height="44"/>
+                                        <color key="backgroundColor" red="0.61960784313725492" green="0.16078431372549021" blue="0.29411764705882354" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="fc140f44cf3b"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Save rating"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="save:" destination="fc899b43b052" eventType="touchUpInside" id="476dcfb638e0"/>
+                                        </connections>
+                                    </button>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="51397b9c2b8f">
+                                        <rect key="frame" x="0.0" y="136.66666666666666" width="345" height="44"/>
+                                        <color key="backgroundColor" red="0.12941176470588237" green="0.10588235294117647" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="7c073c3031ca"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Cancel"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="cancel:" destination="fc899b43b052" eventType="touchUpInside" id="9eb3547d4583"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="e70a66aff1ed"/>
+                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="00f1ece8f5e6" firstAttribute="leading" secondItem="e70a66aff1ed" secondAttribute="leading" constant="24" id="22256316e08a"/>
+                            <constraint firstItem="00f1ece8f5e6" firstAttribute="top" secondItem="e70a66aff1ed" secondAttribute="top" constant="12" id="47e9dfe74899"/>
+                            <constraint firstItem="e70a66aff1ed" firstAttribute="trailing" secondItem="00f1ece8f5e6" secondAttribute="trailing" constant="24" id="a6a70d9f7927"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Rate this title" id="3968066ad73b"/>
+                    <connections>
+                        <outlet property="heading" destination="a3866c142686" id="67d23c4f31f9"/>
+                        <outlet property="stars" destination="16b92d2bde7e" id="861fa863420b"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="d60bba6fba60" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2734" y="100"/>
+        </scene>
+        <!--Official trailer-->
+        <scene sceneID="8fa8ffd18016">
+            <objects>
+                <viewController storyboardIdentifier="TrailerViewController" id="b04f7ccc45b2" customClass="TrailerViewController" customModule="MoodFlix" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="2fb910ecfddd">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="d0c238906831">
+                                <rect key="frame" x="24" y="71" width="345" height="735"/>
+                                <subviews>
+                                    <button contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="a19d2baed629">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="44"/>
+                                        <color key="backgroundColor" red="0.12941176470588237" green="0.10588235294117647" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="6b707f305be7"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.97254901960784312" green="0.95294117647058818" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Close trailer"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="close:" destination="b04f7ccc45b2" eventType="touchUpInside" id="1b7e240cc03d"/>
+                                        </connections>
+                                    </button>
+                                    <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6652fa6767e0">
+                                        <rect key="frame" x="0.0" y="54" width="345" height="681"/>
+                                        <wkWebViewConfiguration key="configuration" allowsInlineMediaPlayback="YES">
+                                            <wkPreferences key="preferences"/>
+                                        </wkWebViewConfiguration>
+                                    </wkWebView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="985ff60e859c"/>
+                        <color key="backgroundColor" red="0.062745098039215685" green="0.050980392156862744" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="d0c238906831" firstAttribute="top" secondItem="985ff60e859c" secondAttribute="top" constant="12" id="600664152208"/>
+                            <constraint firstItem="985ff60e859c" firstAttribute="bottom" secondItem="d0c238906831" secondAttribute="bottom" constant="12" id="62c2890a5bda"/>
+                            <constraint firstItem="985ff60e859c" firstAttribute="trailing" secondItem="d0c238906831" secondAttribute="trailing" constant="24" id="798976b4a45d"/>
+                            <constraint firstItem="d0c238906831" firstAttribute="leading" secondItem="985ff60e859c" secondAttribute="leading" constant="24" id="a95b49705147"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Official trailer" id="d4013f8984b3"/>
+                    <connections>
+                        <outlet property="webView" destination="6652fa6767e0" id="fe41a7583092"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="28561651b8e5" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2734" y="882"/>
+        </scene>
+        <!--Watchlist-->
+        <scene sceneID="00bca96186f8">
+            <objects>
+                <navigationController id="3812320b2ba1" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Watchlist" image="bookmark" catalog="system" id="165dda2bf4c0"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="6fd0023955ae">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="26126aa00a7c" kind="relationship" relationship="rootViewController" id="886d4943d684"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="a57ce557c2ce" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1393" y="973"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="dce9dc78e813">
+            <objects>
+                <tabBarController id="59f1ef0b69a2" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="e7fece04f24f">
+                        <rect key="frame" x="0.0" y="803" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="kt0-Mc-t2y" kind="relationship" relationship="viewControllers" id="7cdb03b19d90"/>
+                        <segue destination="3812320b2ba1" kind="relationship" relationship="viewControllers" id="f3289f3e9a53"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="72dc6c9f7d30" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1425" y="158"/>
+        </scene>
     </scenes>
+    <resources>
+        <image name="bookmark" catalog="system" width="107" height="128"/>
+        <image name="house" catalog="system" width="128" height="108"/>
+    </resources>
 </document>
